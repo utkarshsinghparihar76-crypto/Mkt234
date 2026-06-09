@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Day 1: Fundamentals & Scope - Marketing Communication</title>
+    <style>
+        /* Standalone Presentation Layout Engine */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            color: #1e293b;
+            background-color: #f1f5f9;
+            line-height: 1.5;
+        }
+
+        @page {
+            size: A4 landscape;
+            margin: 0;
+        }
+
+        .slide {
+            width: 297mm;
+            height: 210mm;
+            page-break-after: always;
+            background-color: #ffffff;
+            padding: 25mm 20mm;
+            position: relative;
+            overflow: hidden;
+            display: block;
+        }
+
+        /* Slide Content Components */
+        .slide-header {
+            margin-bottom: 8mm;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 4mm;
+        }
+        
+        .slide-title {
+            margin: 0;
+            font-size: 24pt;
+            font-weight: 700;
+            color: #1e3a8a;
+        }
+
+        .slide-subtitle {
+            margin: 2mm 0 0 0;
+            font-size: 13pt;
+            color: #64748b;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .slide-content {
+            font-size: 12pt;
+            color: #334155;
+            height: 135mm;
+        }
+
+        .slide-footer {
+            position: absolute;
+            bottom: 8mm;
+            left: 20mm;
+            right: 20mm;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 3mm;
+            font-size: 9pt;
+            color: #94a3b8;
+        }
+
+        /* Layout Tables for Rigid Column Positioning */
+        .layout-table {
+            display: table;
+            width: 100%;
+            margin-top: 5mm;
+        }
+        .layout-row {
+            display: table-row;
+        }
+        .layout-cell {
+            display: table-cell;
+            vertical-align: top;
+            padding: 0 10px;
+        }
+        .w-50 { width: 50%; }
+        .w-33 { width: 33.33%; }
+
+        /* Graphic Content Callouts */
+        .highlight-box {
+            background-color: #f8fafc;
+            border-top: 4px solid #3b82f6;
+            border-radius: 6px;
+            padding: 5mm;
+            margin-top: 4mm;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .activity-box {
+            background-color: #fffbeb;
+            border: 1px solid #fef3c7;
+            border-left: 6px solid #d97706;
+            border-radius: 6px;
+            padding: 6mm;
+            margin-top: 4mm;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #475569;
+            padding: 1mm 3mm;
+            border-radius: 12px;
+            font-size: 9pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 3mm;
+        }
+        
+        .slide.activity-slide {
+            background-color: #fafaf9;
+            border-left: 15px solid #d97706;
+        }
+        .slide.activity-slide .badge {
+            background-color: #fef3c7;
+            color: #b45309;
+        }
+        .slide.activity-slide .slide-title {
+            color: #b45309;
+        }
+
+        ul { margin: 4mm 0; padding-left: 6mm; }
+        li { margin-bottom: 3mm; }
+        .right { text-align: right; }
+    </style>
+</head>
+<body>
+
+    <!-- SLIDE 3: DAY 1 - INTRODUCTION & HOOK -->
+    <div class="slide">
+        <div class="slide-header">
+            <span class="badge">Day 1: Fundamentals & Scope</span>
+            <h2 class="slide-title">The Hook: Contrast in Strategy</h2>
+            <p class="slide-subtitle">Analysis of Diverse Communication Motives</p>
+        </div>
+        <div class="slide-content">
+            <p>Before standardizing definitions, we must examine how market placement alters the architecture of messaging. Consider two contrasting commercial campaigns:</p>
+            <div class="layout-table">
+                <div class="layout-row">
+                    <div class="layout-cell w-50">
+                        <div class="highlight-box" style="border-top-color: #ef4444;">
+                            <strong style="color: #ef4444;">Case A: Nike Emotional Branding</strong>
+                            <ul>
+                                <li><strong>Visuals:</strong> High-impact, rapid kinetic cuts, everyday athletes struggling and overcoming limitations.</li>
+                                <li><strong>Acoustics:</strong> Crescendo orchestral tracks, minimal spoken words, punchy voiceover.</li>
+                                <li><strong>Underlying Directive:</strong> Associate consumer self-actualization directly with the corporate logomark.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="layout-cell w-50">
+                        <div class="highlight-box" style="border-top-color: #10b981;">
+                            <strong style="color: #10b981;">Case B: Chronic Illness Medication Ad</strong>
+                            <ul>
+                                <li><strong>Visuals:</strong> Calm pacing, bright domestic environments, families walking in nature parks.</li>
+                                <li><strong>Acoustics:</strong> Monotone, measured voiceover delivering long lists of technical clinical risks.</li>
+                                <li><strong>Underlying Directive:</strong> Establish compliance, mitigate legal risk, inform technical buyers.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p style="margin-top: 4mm;"><strong>Crucial Observation:</strong> Neither ad is simply telling a consumer to buy a product immediately. Both are solving completely distinct cognitive communication challenges.</p>
+        </div>
+        <div class="slide-footer">
+            <div class="layout-table">
+                <div class="layout-row">
+                    <div class="layout-cell w-50">Week 1 &bull; Day 1</div>
+                    <div class="layout-cell w-50 right">Slide 3</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SLIDE 4: DAY 1 - CORE THEORY -->
+    <div class="slide">
+        <div class="slide-header">
+            <span class="badge">Day 1: Fundamentals & Scope</span>
+            <h2 class="slide-title">The Triad Objectives of MarCom</h2>
+            <p class="slide-subtitle">Inform, Persuade, and Remind Framework</p>
+        </div>
+        <div class="slide-content">
+            <p>Marketing Communication (MarCom) encompasses the entire strategic matrix of channels, messages, and media used by an organization to engage its target market. All strategic actions resolve down into three primary vectors:</p>
+            <div class="layout-table">
+                <div class="layout-row">
+                    <div class="layout-cell w-33">
+                        <div class="highlight-box" style="border-top-color: #3b82f6;">
+                            <strong style="color: #3b82f6;">1. To Inform</strong>
+                            <p style="font-size: 10.5pt; margin-top: 2mm;">Typically deployed during market entry or product launch phases. Focuses on building primary demand, establishing feature awareness, explaining complex mechanics, and demystifying pricing models.</p>
+                        </div>
+                    </div>
+                    <div class="layout-cell w-33">
+                        <div class="highlight-box" style="border-top-color: #10b981;">
+                            <strong style="color: #10b981;">2. To Persuade</strong>
+                            <p style="font-size: 10.5pt; margin-top: 2mm;">Deploys highly structured competitive differentiation messaging. Designed to migrate secondary demand, alter brand perceptions, stimulate brand switching, and drive transaction commitments.</p>
+                        </div>
+                    </div>
+                    <div class="layout-cell w-33">
+                        <div class="highlight-box" style="border-top-color: #8b5cf6;">
+                            <strong style="color: #8b5cf6;">3. To Remind</strong>
+                            <p style="font-size: 10.5pt; margin-top: 2mm;">Utilized by dominant mature market players. Designed to prevent cognitive decay, maintain top-of-mind awareness (TOMA), and reinforce behavioral post-purchase loyalty loops.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slide-footer">
+            <div class="layout-table">
+                <div class="layout-row">
+                    <div class="layout-cell w-50">Week 1 &bull; Day 1</div>
+                    <div class="layout-cell w-50 right">Slide 4</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SLIDE 5: DAY 1 - CLASSROOM WORKSHOP -->
+    <div class="slide activity-slide">
+        <div class="slide-header">
+            <span class="badge">Day 1: Classroom Activity</span>
+            <h2 class="slide-title">Workshop: The Triad Objective Audit</h2>
+            <p class="slide-subtitle">Deconstructing Personal Purchase Motivations</p>
+        </div>
+        <div class="slide-content">
+            <div class="activity-box">
+                <strong>Activity Assignment Parameters (Duration: 20 Minutes)</strong>
+                <p>Students must isolate an explicit product or service transaction they personally finalized within the past 30 days. They will write out and present a diagnostic analysis addressing the following vectors:</p>
+                <ol>
+                    <li>Identify the exact brand and item purchased.</li>
+                    <li>Map out the most memorable communication touchpoint encountered prior to purchase.</li>
+                    <li>Deconstruct whether that specific touchpoint operated primarily to <strong>Inform</strong>, <strong>Persuade</strong>, or <strong>Remind</strong>. Provide empirical justification.</li>
+                </ol>
+            </div>
+            <p style="margin-top: 4mm; font-size: 11pt;"><strong>Instructor Note:</strong> Force students to look beyond the immediate transaction. Did a reminder ad activate a pre-existing preference, or did a hyper-informative webpage resolve an explicit functional friction point?</p>
+        </div>
+        <div class="slide-footer">
+            <div class="layout-table">
+                <div class="layout-row">
+                    <div class="layout-cell w-50">Week 1 &bull; Day 1</div>
+                    <div class="layout-cell w-50 right">Slide 5</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
